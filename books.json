@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T00:54:56Z",
- "count": 305,
+ "updated": "2026-12-02T10:01:41Z",
+ "count": 306,
  "books": [
+  {
+   "id": "166663242-24178",
+   "reader": "Vince",
+   "title": "Charlotte’s Web",
+   "subtitle": "",
+   "series": "",
+   "author": "E.B. White",
+   "rating": 5,
+   "date": "Vince read December 2026",
+   "pages": "83 pages",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1628267712l/24178.jpg",
+   "ol_checked": true
+  },
   {
    "id": "166663242-220772908",
    "reader": "Vince",
