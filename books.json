@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02T10:01:41Z",
- "count": 306,
+ "updated": "2026-12-03T14:24:03Z",
+ "count": 307,
  "books": [
+  {
+   "id": "166663242-469933",
+   "reader": "Vince",
+   "title": "Hondo",
+   "subtitle": "",
+   "series": "",
+   "author": "Louis L'Amour",
+   "rating": 5,
+   "date": "Vince read December 2026",
+   "pages": "179 pages",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320468717l/469933.jpg",
+   "ol_checked": true
+  },
   {
    "id": "166663242-24178",
    "reader": "Vince",
