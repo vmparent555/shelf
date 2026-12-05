@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T20:15:05Z",
- "count": 307,
+ "updated": "2026-12-05T19:49:45Z",
+ "count": 309,
  "books": [
   {
    "id": "166663242-469933",
@@ -882,6 +882,32 @@
    "date": "Vince added June 2023",
    "pages": "368 pages",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1633370523l/58539346.jpg"
+  },
+  {
+   "id": "78748822-55079458",
+   "reader": "Missy",
+   "title": "No Way Out",
+   "subtitle": "",
+   "series": "",
+   "author": "Fern Michaels",
+   "rating": 2,
+   "date": "Missy read December 2026",
+   "pages": "288 pages",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1598194591l/55079458.jpg",
+   "ol_checked": true
+  },
+  {
+   "id": "78748822-240381497",
+   "reader": "Missy",
+   "title": "The One Day You Were My Husband",
+   "subtitle": "",
+   "series": "",
+   "author": "Rosie Walsh",
+   "rating": 3,
+   "date": "Missy read December 2026",
+   "pages": "",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1755658534l/240381497.jpg",
+   "ol_checked": true
   },
   {
    "id": "78748822-35506325",
