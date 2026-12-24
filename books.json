@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T18:36:56Z",
- "count": 309,
+ "updated": "2026-12-24T18:14:52Z",
+ "count": 311,
  "books": [
   {
    "id": "166663242-469933",
@@ -882,6 +882,32 @@
    "date": "Vince added June 2023",
    "pages": "368 pages",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1633370523l/58539346.jpg"
+  },
+  {
+   "id": "78748822-51540935",
+   "reader": "Missy",
+   "title": "The Whisper Man",
+   "subtitle": "",
+   "series": "",
+   "author": "Alex North",
+   "rating": 3,
+   "date": "Missy read December 2026",
+   "pages": "400 pages",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1579073397l/51540935SY75_.jpg",
+   "ol_checked": true
+  },
+  {
+   "id": "78748822-248238131",
+   "reader": "Missy",
+   "title": "Sometimes I Scare Myself",
+   "subtitle": "A Collection of Horror",
+   "series": "",
+   "author": "Jeneva Rose",
+   "rating": 3,
+   "date": "Missy read December 2026",
+   "pages": "288 pages",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1773188191l/248238131.jpg",
+   "ol_checked": true
   },
   {
    "id": "78748822-55079458",
